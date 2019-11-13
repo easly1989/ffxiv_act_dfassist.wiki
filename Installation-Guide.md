@@ -1,3 +1,6 @@
+### Required as of version 2.0.0
+To ensure that the plugins works correctly please install [.NET Framework 4.7.2](https://dotnet.microsoft.com/download/thank-you/net472)
+
 ### Download Binaries
   - You can download the latest binaries from [here](https://github.com/easly1989/ffxiv_act_dfassist/releases/latest)<br>
   - Unzip the binaries in a dedicated folder (for example ACT_PATH/Plguin/DFAssist)
