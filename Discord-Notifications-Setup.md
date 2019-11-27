@@ -22,15 +22,16 @@
 
     ![5](https://user-images.githubusercontent.com/3910202/68768133-3836ed80-0622-11ea-9d7d-2eca4863a806.png)
 
-7. Then enter the link copied to Webhook URL, and Username.
+7. Then enter the link copied to Webhook URL, and your UserId.
 
     ![6](https://user-images.githubusercontent.com/3910202/68768135-3a994780-0622-11ea-8aef-2bb66f62c7a3.png)
-
-> The Username can be any string, **but cannot be left empty** (as it is needed by the webhook handler);
-> If you use your username, it should result in a "mention" (as it calls @username in the message)
 
 8. Click __Test Configuration__ to see if everything is working.
 
     ![7](https://user-images.githubusercontent.com/3910202/68768141-3cfba180-0622-11ea-9e94-daf5dfe35bf1.png)
+
+9. The result should look like this (©[jekyll87](https://github.com/jekyll87))
+
+    ![8](https://user-images.githubusercontent.com/58228225/69738356-fb7bf380-1103-11ea-8407-bebb6bf4e47e.png)
 
 DONE!
