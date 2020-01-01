@@ -5,8 +5,9 @@ Building should be really straight forward
  - [Advanced Combat Tracker (latest version)](https://advancedcombattracker.com/includes/page-download.php?id=57)
 #### How To Build
  1. Download or checkout the sources
+ 2. Extract the content of **externals.zip** 
+   - The folder structure should be like 'Sources/externals/*.dll & *.exe
  2. Open the **DFAssist.sln**
- 3. Add the reference to your **Advanced Combat Tracker.exe** in **DFAssist.csproj**
  4. Build!
  
 #### Side notes
